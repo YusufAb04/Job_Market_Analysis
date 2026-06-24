@@ -43,6 +43,6 @@ Due to its size, the raw data file isn't tracked in git directly. You can downlo
 
 ## Running this project
 
-1. Open `Big_Data_Analysis.ipynb` in Jupyter or Google Colab.
+1. Open `Big_Data_Analysis.ipynb`.
 2. Ensure `data.csv` is present in the same directory.
 3. Run all cells top to bottom.
